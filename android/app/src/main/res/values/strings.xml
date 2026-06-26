@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Aviator Signal Bot</string>
+    <string name="title_activity_main">Aviator Signal Bot</string>
+    <string name="package_name">com.aviatorsignals.app</string>
+    <string name="custom_url_scheme">com.aviatorsignals.app</string>
+</resources>

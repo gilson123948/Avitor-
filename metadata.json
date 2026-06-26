@@ -1,0 +1,6 @@
+{
+  "name": "Aviator Signals Dashboard",
+  "description": "Painel inteligente para monitoramento, análise e simulação de sinais do jogo Aviator. Configure padrões, visualize estatísticas em tempo real e exporte scripts automatizados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
